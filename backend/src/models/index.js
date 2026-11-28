@@ -1,0 +1,17 @@
+module.exports = {
+  Restaurant: require('./Restaurant'),
+  Plan: require('./Plan'),
+  Subscription: require('./Subscription'),
+  User: require('./User'),
+  Table: require('./Table'),
+  Category: require('./Category'),
+  MenuItem: require('./MenuItem'),
+  Deal: require('./Deal'),
+  Order: require('./Order'),
+  HelpRequest: require('./HelpRequest'),
+  Payment: require('./Payment'),
+  Review: require('./Review'),
+  Reward: require('./Reward'),
+  Game: require('./Game'),
+  Settings: require('./Settings'),
+};

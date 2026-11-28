@@ -1,0 +1,9 @@
+{
+  "name": "RestoSaaS Table Menu",
+  "short_name": "Table Menu",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ea580c",
+  "icons": []
+}
