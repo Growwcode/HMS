@@ -36,10 +36,10 @@ async function seed() {
   ]);
 
   // 1. Superadmin
-  const superPassword = await User.hashPassword('SuperAdmin123!');
+  const superPassword = await User.hashPassword('123456');
   await User.create({
     name: 'Platform Superadmin',
-    email: 'superadmin@restosaas.local',
+    email: 'admin',
     passwordHash: superPassword,
     role: 'superadmin',
     restaurantId: null,
@@ -309,7 +309,7 @@ async function seed() {
 
   console.log('Seed complete!');
   console.log('-------------------------------------------');
-  console.log('Superadmin : superadmin@restosaas.local / SuperAdmin123!');
+  console.log('Superadmin : admin / 123456');
   console.log('Owner      : owner@goldenfork.local / Demo123!');
   console.log('Manager    : manager@goldenfork.local / Demo123!');
   console.log('Waiter     : waiter@goldenfork.local / Demo123!');
